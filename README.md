@@ -2,15 +2,15 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[#-------------------]` **27 / 300**
+**Progress:** `[##------------------]` **30 / 300**
 
-Easy: **13** | Medium: **14** | Hard: **0**
+Easy: **13** | Medium: **16** | Hard: **1**
 
 ## Topics
 
 | # | Topic | Solved |
 |---|-------|--------|
-| 1 | [Array and Hashing](#1-array-and-hashing) | 27 / 30 |
+| 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 0 / 15 |
 | 3 | [Strings](#3-strings) | 0 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
@@ -29,7 +29,7 @@ Easy: **13** | Medium: **14** | Hard: **0**
 
 ## 1. Array and Hashing
 
-**27 / 30 solved**
+**30 / 30 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -60,6 +60,9 @@ Easy: **13** | Medium: **14** | Hard: **0**
 | 54 | [Spiral Matrix](./01-Array-and-Hashing/0054-spiral-matrix) | Medium | [Link](https://leetcode.com/problems/spiral-matrix/) |
 | 75 | [Sort Colors](./01-Array-and-Hashing/0075-sort-colors) | Medium | [Link](https://leetcode.com/problems/sort-colors/) |
 | 31 | [Next Permutation](./01-Array-and-Hashing/0031-next-permutation) | Medium | [Link](https://leetcode.com/problems/next-permutation/) |
+| 152 | [Maximum Product Subarray](./01-Array-and-Hashing/0152-maximum-product-subarray) | Medium | [Link](https://leetcode.com/problems/maximum-product-subarray/) |
+| 525 | [Contiguous Array](./01-Array-and-Hashing/0525-contiguous-array) | Medium | [Link](https://leetcode.com/problems/contiguous-array/) |
+| 41 | [First Missing Positive](./01-Array-and-Hashing/0041-first-missing-positive) | Hard | [Link](https://leetcode.com/problems/first-missing-positive/) |
 
 ## 2. Two Pointers
 

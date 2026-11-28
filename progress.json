@@ -241,5 +241,32 @@
     "topic": "Array and Hashing",
     "path": "01-Array-and-Hashing/0031-next-permutation",
     "status": "done"
+  },
+  {
+    "id": 152,
+    "title": "Maximum Product Subarray",
+    "slug": "maximum-product-subarray",
+    "difficulty": "Medium",
+    "topic": "Array and Hashing",
+    "path": "01-Array-and-Hashing/0152-maximum-product-subarray",
+    "status": "done"
+  },
+  {
+    "id": 525,
+    "title": "Contiguous Array",
+    "slug": "contiguous-array",
+    "difficulty": "Medium",
+    "topic": "Array and Hashing",
+    "path": "01-Array-and-Hashing/0525-contiguous-array",
+    "status": "done"
+  },
+  {
+    "id": 41,
+    "title": "First Missing Positive",
+    "slug": "first-missing-positive",
+    "difficulty": "Hard",
+    "topic": "Array and Hashing",
+    "path": "01-Array-and-Hashing/0041-first-missing-positive",
+    "status": "done"
   }
 ]
