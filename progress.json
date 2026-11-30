@@ -268,5 +268,32 @@
     "topic": "Array and Hashing",
     "path": "01-Array-and-Hashing/0041-first-missing-positive",
     "status": "done"
+  },
+  {
+    "id": 125,
+    "title": "Valid Palindrome",
+    "slug": "valid-palindrome",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0125-valid-palindrome",
+    "status": "done"
+  },
+  {
+    "id": 344,
+    "title": "Reverse String",
+    "slug": "reverse-string",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0344-reverse-string",
+    "status": "done"
+  },
+  {
+    "id": 26,
+    "title": "Remove Duplicates from Sorted Array",
+    "slug": "remove-duplicates-from-sorted-array",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0026-remove-duplicates-from-sorted-array",
+    "status": "done"
   }
 ]
