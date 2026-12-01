@@ -2,16 +2,16 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[##------------------]` **33 / 300**
+**Progress:** `[##------------------]` **36 / 300**
 
-Easy: **16** | Medium: **16** | Hard: **1**
+Easy: **19** | Medium: **16** | Hard: **1**
 
 ## Topics
 
 | # | Topic | Solved |
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
-| 2 | [Two Pointers](#2-two-pointers) | 3 / 15 |
+| 2 | [Two Pointers](#2-two-pointers) | 6 / 15 |
 | 3 | [Strings](#3-strings) | 0 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
@@ -66,13 +66,16 @@ Easy: **16** | Medium: **16** | Hard: **1**
 
 ## 2. Two Pointers
 
-**3 / 15 solved**
+**6 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
 | 125 | [Valid Palindrome](./02-Two-Pointers/0125-valid-palindrome) | Easy | [Link](https://leetcode.com/problems/valid-palindrome/) |
 | 344 | [Reverse String](./02-Two-Pointers/0344-reverse-string) | Easy | [Link](https://leetcode.com/problems/reverse-string/) |
 | 26 | [Remove Duplicates from Sorted Array](./02-Two-Pointers/0026-remove-duplicates-from-sorted-array) | Easy | [Link](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
+| 27 | [Remove Element](./02-Two-Pointers/0027-remove-element) | Easy | [Link](https://leetcode.com/problems/remove-element/) |
+| 88 | [Merge Sorted Array](./02-Two-Pointers/0088-merge-sorted-array) | Easy | [Link](https://leetcode.com/problems/merge-sorted-array/) |
+| 977 | [Squares of a Sorted Array](./02-Two-Pointers/0977-squares-of-a-sorted-array) | Easy | [Link](https://leetcode.com/problems/squares-of-a-sorted-array/) |
 
 ## 3. Strings
 

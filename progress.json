@@ -295,5 +295,32 @@
     "topic": "Two Pointers",
     "path": "02-Two-Pointers/0026-remove-duplicates-from-sorted-array",
     "status": "done"
+  },
+  {
+    "id": 27,
+    "title": "Remove Element",
+    "slug": "remove-element",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0027-remove-element",
+    "status": "done"
+  },
+  {
+    "id": 88,
+    "title": "Merge Sorted Array",
+    "slug": "merge-sorted-array",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0088-merge-sorted-array",
+    "status": "done"
+  },
+  {
+    "id": 977,
+    "title": "Squares of a Sorted Array",
+    "slug": "squares-of-a-sorted-array",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0977-squares-of-a-sorted-array",
+    "status": "done"
   }
 ]
