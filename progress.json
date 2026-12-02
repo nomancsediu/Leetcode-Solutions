@@ -322,5 +322,32 @@
     "topic": "Two Pointers",
     "path": "02-Two-Pointers/0977-squares-of-a-sorted-array",
     "status": "done"
+  },
+  {
+    "id": 392,
+    "title": "Is Subsequence",
+    "slug": "is-subsequence",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0392-is-subsequence",
+    "status": "done"
+  },
+  {
+    "id": 680,
+    "title": "Valid Palindrome II",
+    "slug": "valid-palindrome-ii",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0680-valid-palindrome-ii",
+    "status": "done"
+  },
+  {
+    "id": 167,
+    "title": "Two Sum II - Input Array Is Sorted",
+    "slug": "two-sum-ii-input-array-is-sorted",
+    "difficulty": "Medium",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted",
+    "status": "done"
   }
 ]

@@ -2,16 +2,16 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[##------------------]` **36 / 300**
+**Progress:** `[##------------------]` **39 / 300**
 
-Easy: **19** | Medium: **16** | Hard: **1**
+Easy: **21** | Medium: **17** | Hard: **1**
 
 ## Topics
 
 | # | Topic | Solved |
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
-| 2 | [Two Pointers](#2-two-pointers) | 6 / 15 |
+| 2 | [Two Pointers](#2-two-pointers) | 9 / 15 |
 | 3 | [Strings](#3-strings) | 0 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
@@ -66,7 +66,7 @@ Easy: **19** | Medium: **16** | Hard: **1**
 
 ## 2. Two Pointers
 
-**6 / 15 solved**
+**9 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -76,6 +76,9 @@ Easy: **19** | Medium: **16** | Hard: **1**
 | 27 | [Remove Element](./02-Two-Pointers/0027-remove-element) | Easy | [Link](https://leetcode.com/problems/remove-element/) |
 | 88 | [Merge Sorted Array](./02-Two-Pointers/0088-merge-sorted-array) | Easy | [Link](https://leetcode.com/problems/merge-sorted-array/) |
 | 977 | [Squares of a Sorted Array](./02-Two-Pointers/0977-squares-of-a-sorted-array) | Easy | [Link](https://leetcode.com/problems/squares-of-a-sorted-array/) |
+| 392 | [Is Subsequence](./02-Two-Pointers/0392-is-subsequence) | Easy | [Link](https://leetcode.com/problems/is-subsequence/) |
+| 680 | [Valid Palindrome II](./02-Two-Pointers/0680-valid-palindrome-ii) | Easy | [Link](https://leetcode.com/problems/valid-palindrome-ii/) |
+| 167 | [Two Sum II - Input Array Is Sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) | Medium | [Link](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
 
 ## 3. Strings
 
