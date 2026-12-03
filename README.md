@@ -2,16 +2,16 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[##------------------]` **39 / 300**
+**Progress:** `[##------------------]` **42 / 300**
 
-Easy: **21** | Medium: **17** | Hard: **1**
+Easy: **21** | Medium: **20** | Hard: **1**
 
 ## Topics
 
 | # | Topic | Solved |
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
-| 2 | [Two Pointers](#2-two-pointers) | 9 / 15 |
+| 2 | [Two Pointers](#2-two-pointers) | 12 / 15 |
 | 3 | [Strings](#3-strings) | 0 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
@@ -66,7 +66,7 @@ Easy: **21** | Medium: **17** | Hard: **1**
 
 ## 2. Two Pointers
 
-**9 / 15 solved**
+**12 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -79,6 +79,9 @@ Easy: **21** | Medium: **17** | Hard: **1**
 | 392 | [Is Subsequence](./02-Two-Pointers/0392-is-subsequence) | Easy | [Link](https://leetcode.com/problems/is-subsequence/) |
 | 680 | [Valid Palindrome II](./02-Two-Pointers/0680-valid-palindrome-ii) | Easy | [Link](https://leetcode.com/problems/valid-palindrome-ii/) |
 | 167 | [Two Sum II - Input Array Is Sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) | Medium | [Link](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
+| 15 | [3Sum](./02-Two-Pointers/0015-3sum) | Medium | [Link](https://leetcode.com/problems/3sum/) |
+| 11 | [Container With Most Water](./02-Two-Pointers/0011-container-with-most-water) | Medium | [Link](https://leetcode.com/problems/container-with-most-water/) |
+| 80 | [Remove Duplicates from Sorted Array II](./02-Two-Pointers/0080-remove-duplicates-from-sorted-array-ii) | Medium | [Link](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) |
 
 ## 3. Strings
 
