@@ -2,16 +2,16 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[##------------------]` **42 / 300**
+**Progress:** `[###-----------------]` **45 / 300**
 
-Easy: **21** | Medium: **20** | Hard: **1**
+Easy: **21** | Medium: **22** | Hard: **2**
 
 ## Topics
 
 | # | Topic | Solved |
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
-| 2 | [Two Pointers](#2-two-pointers) | 12 / 15 |
+| 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
 | 3 | [Strings](#3-strings) | 0 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
@@ -66,7 +66,7 @@ Easy: **21** | Medium: **20** | Hard: **1**
 
 ## 2. Two Pointers
 
-**12 / 15 solved**
+**15 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -82,6 +82,9 @@ Easy: **21** | Medium: **20** | Hard: **1**
 | 15 | [3Sum](./02-Two-Pointers/0015-3sum) | Medium | [Link](https://leetcode.com/problems/3sum/) |
 | 11 | [Container With Most Water](./02-Two-Pointers/0011-container-with-most-water) | Medium | [Link](https://leetcode.com/problems/container-with-most-water/) |
 | 80 | [Remove Duplicates from Sorted Array II](./02-Two-Pointers/0080-remove-duplicates-from-sorted-array-ii) | Medium | [Link](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) |
+| 16 | [3Sum Closest](./02-Two-Pointers/0016-3sum-closest) | Medium | [Link](https://leetcode.com/problems/3sum-closest/) |
+| 18 | [4Sum](./02-Two-Pointers/0018-4sum) | Medium | [Link](https://leetcode.com/problems/4sum/) |
+| 42 | [Trapping Rain Water](./02-Two-Pointers/0042-trapping-rain-water) | Hard | [Link](https://leetcode.com/problems/trapping-rain-water/) |
 
 ## 3. Strings
 

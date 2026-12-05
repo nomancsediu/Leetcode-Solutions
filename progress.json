@@ -376,5 +376,32 @@
     "topic": "Two Pointers",
     "path": "02-Two-Pointers/0080-remove-duplicates-from-sorted-array-ii",
     "status": "done"
+  },
+  {
+    "id": 16,
+    "title": "3Sum Closest",
+    "slug": "3sum-closest",
+    "difficulty": "Medium",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0016-3sum-closest",
+    "status": "done"
+  },
+  {
+    "id": 18,
+    "title": "4Sum",
+    "slug": "4sum",
+    "difficulty": "Medium",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0018-4sum",
+    "status": "done"
+  },
+  {
+    "id": 42,
+    "title": "Trapping Rain Water",
+    "slug": "trapping-rain-water",
+    "difficulty": "Hard",
+    "topic": "Two Pointers",
+    "path": "02-Two-Pointers/0042-trapping-rain-water",
+    "status": "done"
   }
 ]
