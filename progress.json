@@ -403,5 +403,32 @@
     "topic": "Two Pointers",
     "path": "02-Two-Pointers/0042-trapping-rain-water",
     "status": "done"
+  },
+  {
+    "id": 14,
+    "title": "Longest Common Prefix",
+    "slug": "longest-common-prefix",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "path": "03-Strings/0014-longest-common-prefix",
+    "status": "done"
+  },
+  {
+    "id": 58,
+    "title": "Length of Last Word",
+    "slug": "length-of-last-word",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "path": "03-Strings/0058-length-of-last-word",
+    "status": "done"
+  },
+  {
+    "id": 28,
+    "title": "Find the Index of the First Occurrence in a String",
+    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "path": "03-Strings/0028-find-the-index-of-the-first-occurrence-in-a-string",
+    "status": "done"
   }
 ]
