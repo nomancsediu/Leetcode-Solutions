@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[###-----------------]` **48 / 300**
+**Progress:** `[###-----------------]` **51 / 300**
 
-Easy: **24** | Medium: **22** | Hard: **2**
+Easy: **26** | Medium: **23** | Hard: **2**
 
 ## Topics
 
@@ -12,7 +12,7 @@ Easy: **24** | Medium: **22** | Hard: **2**
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
-| 3 | [Strings](#3-strings) | 3 / 20 |
+| 3 | [Strings](#3-strings) | 6 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
@@ -88,13 +88,16 @@ Easy: **24** | Medium: **22** | Hard: **2**
 
 ## 3. Strings
 
-**3 / 20 solved**
+**6 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
 | 14 | [Longest Common Prefix](./03-Strings/0014-longest-common-prefix) | Easy | [Link](https://leetcode.com/problems/longest-common-prefix/) |
 | 58 | [Length of Last Word](./03-Strings/0058-length-of-last-word) | Easy | [Link](https://leetcode.com/problems/length-of-last-word/) |
 | 28 | [Find the Index of the First Occurrence in a String](./03-Strings/0028-find-the-index-of-the-first-occurrence-in-a-string) | Easy | [Link](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) |
+| 13 | [Roman to Integer](./03-Strings/0013-roman-to-integer) | Easy | [Link](https://leetcode.com/problems/roman-to-integer/) |
+| 67 | [Add Binary](./03-Strings/0067-add-binary) | Medium | [Link](https://leetcode.com/problems/add-binary/) |
+| 383 | [Ransom Note](./03-Strings/0383-ransom-note) | Easy | [Link](https://leetcode.com/problems/ransom-note/) |
 
 ## 4. Sliding Window
 
