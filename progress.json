@@ -457,5 +457,32 @@
     "topic": "Strings",
     "path": "03-Strings/0383-ransom-note",
     "status": "done"
+  },
+  {
+    "id": 387,
+    "title": "First Unique Character in a String",
+    "slug": "first-unique-character-in-a-string",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "path": "03-Strings/0387-first-unique-character-in-a-string",
+    "status": "done"
+  },
+  {
+    "id": 345,
+    "title": "Reverse Vowels of a String",
+    "slug": "reverse-vowels-of-a-string",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "path": "03-Strings/0345-reverse-vowels-of-a-string",
+    "status": "done"
+  },
+  {
+    "id": 415,
+    "title": "Add Strings",
+    "slug": "add-strings",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "path": "03-Strings/0415-add-strings",
+    "status": "done"
   }
 ]

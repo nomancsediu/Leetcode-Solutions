@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[###-----------------]` **51 / 300**
+**Progress:** `[###-----------------]` **54 / 300**
 
-Easy: **26** | Medium: **23** | Hard: **2**
+Easy: **29** | Medium: **23** | Hard: **2**
 
 ## Topics
 
@@ -12,7 +12,7 @@ Easy: **26** | Medium: **23** | Hard: **2**
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
-| 3 | [Strings](#3-strings) | 6 / 20 |
+| 3 | [Strings](#3-strings) | 9 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
@@ -88,7 +88,7 @@ Easy: **26** | Medium: **23** | Hard: **2**
 
 ## 3. Strings
 
-**6 / 20 solved**
+**9 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -98,6 +98,9 @@ Easy: **26** | Medium: **23** | Hard: **2**
 | 13 | [Roman to Integer](./03-Strings/0013-roman-to-integer) | Easy | [Link](https://leetcode.com/problems/roman-to-integer/) |
 | 67 | [Add Binary](./03-Strings/0067-add-binary) | Medium | [Link](https://leetcode.com/problems/add-binary/) |
 | 383 | [Ransom Note](./03-Strings/0383-ransom-note) | Easy | [Link](https://leetcode.com/problems/ransom-note/) |
+| 387 | [First Unique Character in a String](./03-Strings/0387-first-unique-character-in-a-string) | Easy | [Link](https://leetcode.com/problems/first-unique-character-in-a-string/) |
+| 345 | [Reverse Vowels of a String](./03-Strings/0345-reverse-vowels-of-a-string) | Easy | [Link](https://leetcode.com/problems/reverse-vowels-of-a-string/) |
+| 415 | [Add Strings](./03-Strings/0415-add-strings) | Easy | [Link](https://leetcode.com/problems/add-strings/) |
 
 ## 4. Sliding Window
 
