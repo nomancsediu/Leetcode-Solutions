@@ -484,5 +484,32 @@
     "topic": "Strings",
     "path": "03-Strings/0415-add-strings",
     "status": "done"
+  },
+  {
+    "id": 409,
+    "title": "Longest Palindrome",
+    "slug": "longest-palindrome",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "path": "03-Strings/0409-longest-palindrome",
+    "status": "done"
+  },
+  {
+    "id": 151,
+    "title": "Reverse Words in a String",
+    "slug": "reverse-words-in-a-string",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0151-reverse-words-in-a-string",
+    "status": "done"
+  },
+  {
+    "id": 12,
+    "title": "Integer to Roman",
+    "slug": "integer-to-roman",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0012-integer-to-roman",
+    "status": "done"
   }
 ]

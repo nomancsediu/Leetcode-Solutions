@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[###-----------------]` **54 / 300**
+**Progress:** `[###-----------------]` **57 / 300**
 
-Easy: **29** | Medium: **23** | Hard: **2**
+Easy: **30** | Medium: **25** | Hard: **2**
 
 ## Topics
 
@@ -12,7 +12,7 @@ Easy: **29** | Medium: **23** | Hard: **2**
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
-| 3 | [Strings](#3-strings) | 9 / 20 |
+| 3 | [Strings](#3-strings) | 12 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
@@ -88,7 +88,7 @@ Easy: **29** | Medium: **23** | Hard: **2**
 
 ## 3. Strings
 
-**9 / 20 solved**
+**12 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -101,6 +101,9 @@ Easy: **29** | Medium: **23** | Hard: **2**
 | 387 | [First Unique Character in a String](./03-Strings/0387-first-unique-character-in-a-string) | Easy | [Link](https://leetcode.com/problems/first-unique-character-in-a-string/) |
 | 345 | [Reverse Vowels of a String](./03-Strings/0345-reverse-vowels-of-a-string) | Easy | [Link](https://leetcode.com/problems/reverse-vowels-of-a-string/) |
 | 415 | [Add Strings](./03-Strings/0415-add-strings) | Easy | [Link](https://leetcode.com/problems/add-strings/) |
+| 409 | [Longest Palindrome](./03-Strings/0409-longest-palindrome) | Easy | [Link](https://leetcode.com/problems/longest-palindrome/) |
+| 151 | [Reverse Words in a String](./03-Strings/0151-reverse-words-in-a-string) | Medium | [Link](https://leetcode.com/problems/reverse-words-in-a-string/) |
+| 12 | [Integer to Roman](./03-Strings/0012-integer-to-roman) | Medium | [Link](https://leetcode.com/problems/integer-to-roman/) |
 
 ## 4. Sliding Window
 
