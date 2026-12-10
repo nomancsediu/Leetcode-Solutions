@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[###-----------------]` **57 / 300**
+**Progress:** `[####----------------]` **60 / 300**
 
-Easy: **30** | Medium: **25** | Hard: **2**
+Easy: **30** | Medium: **28** | Hard: **2**
 
 ## Topics
 
@@ -12,7 +12,7 @@ Easy: **30** | Medium: **25** | Hard: **2**
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
-| 3 | [Strings](#3-strings) | 12 / 20 |
+| 3 | [Strings](#3-strings) | 15 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
@@ -88,7 +88,7 @@ Easy: **30** | Medium: **25** | Hard: **2**
 
 ## 3. Strings
 
-**12 / 20 solved**
+**15 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -104,6 +104,9 @@ Easy: **30** | Medium: **25** | Hard: **2**
 | 409 | [Longest Palindrome](./03-Strings/0409-longest-palindrome) | Easy | [Link](https://leetcode.com/problems/longest-palindrome/) |
 | 151 | [Reverse Words in a String](./03-Strings/0151-reverse-words-in-a-string) | Medium | [Link](https://leetcode.com/problems/reverse-words-in-a-string/) |
 | 12 | [Integer to Roman](./03-Strings/0012-integer-to-roman) | Medium | [Link](https://leetcode.com/problems/integer-to-roman/) |
+| 5 | [Longest Palindromic Substring](./03-Strings/0005-longest-palindromic-substring) | Medium | [Link](https://leetcode.com/problems/longest-palindromic-substring/) |
+| 647 | [Palindromic Substrings](./03-Strings/0647-palindromic-substrings) | Medium | [Link](https://leetcode.com/problems/palindromic-substrings/) |
+| 8 | [String to Integer (atoi)](./03-Strings/0008-string-to-integer-atoi) | Medium | [Link](https://leetcode.com/problems/string-to-integer-atoi/) |
 
 ## 4. Sliding Window
 

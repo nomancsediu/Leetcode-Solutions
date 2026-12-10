@@ -511,5 +511,32 @@
     "topic": "Strings",
     "path": "03-Strings/0012-integer-to-roman",
     "status": "done"
+  },
+  {
+    "id": 5,
+    "title": "Longest Palindromic Substring",
+    "slug": "longest-palindromic-substring",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0005-longest-palindromic-substring",
+    "status": "done"
+  },
+  {
+    "id": 647,
+    "title": "Palindromic Substrings",
+    "slug": "palindromic-substrings",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0647-palindromic-substrings",
+    "status": "done"
+  },
+  {
+    "id": 8,
+    "title": "String to Integer (atoi)",
+    "slug": "string-to-integer-atoi",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0008-string-to-integer-atoi",
+    "status": "done"
   }
 ]
