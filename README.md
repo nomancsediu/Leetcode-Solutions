@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[####----------------]` **60 / 300**
+**Progress:** `[####----------------]` **63 / 300**
 
-Easy: **30** | Medium: **28** | Hard: **2**
+Easy: **30** | Medium: **31** | Hard: **2**
 
 ## Topics
 
@@ -12,7 +12,7 @@ Easy: **30** | Medium: **28** | Hard: **2**
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
-| 3 | [Strings](#3-strings) | 15 / 20 |
+| 3 | [Strings](#3-strings) | 18 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
@@ -88,7 +88,7 @@ Easy: **30** | Medium: **28** | Hard: **2**
 
 ## 3. Strings
 
-**15 / 20 solved**
+**18 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -107,6 +107,9 @@ Easy: **30** | Medium: **28** | Hard: **2**
 | 5 | [Longest Palindromic Substring](./03-Strings/0005-longest-palindromic-substring) | Medium | [Link](https://leetcode.com/problems/longest-palindromic-substring/) |
 | 647 | [Palindromic Substrings](./03-Strings/0647-palindromic-substrings) | Medium | [Link](https://leetcode.com/problems/palindromic-substrings/) |
 | 8 | [String to Integer (atoi)](./03-Strings/0008-string-to-integer-atoi) | Medium | [Link](https://leetcode.com/problems/string-to-integer-atoi/) |
+| 43 | [Multiply Strings](./03-Strings/0043-multiply-strings) | Medium | [Link](https://leetcode.com/problems/multiply-strings/) |
+| 6 | [Zigzag Conversion](./03-Strings/0006-zigzag-conversion) | Medium | [Link](https://leetcode.com/problems/zigzag-conversion/) |
+| 38 | [Count and Say](./03-Strings/0038-count-and-say) | Medium | [Link](https://leetcode.com/problems/count-and-say/) |
 
 ## 4. Sliding Window
 

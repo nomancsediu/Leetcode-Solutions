@@ -538,5 +538,32 @@
     "topic": "Strings",
     "path": "03-Strings/0008-string-to-integer-atoi",
     "status": "done"
+  },
+  {
+    "id": 43,
+    "title": "Multiply Strings",
+    "slug": "multiply-strings",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0043-multiply-strings",
+    "status": "done"
+  },
+  {
+    "id": 6,
+    "title": "Zigzag Conversion",
+    "slug": "zigzag-conversion",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0006-zigzag-conversion",
+    "status": "done"
+  },
+  {
+    "id": 38,
+    "title": "Count and Say",
+    "slug": "count-and-say",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0038-count-and-say",
+    "status": "done"
   }
 ]
