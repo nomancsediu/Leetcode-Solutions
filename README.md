@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[####----------------]` **63 / 300**
+**Progress:** `[####----------------]` **66 / 300**
 
-Easy: **30** | Medium: **31** | Hard: **2**
+Easy: **31** | Medium: **32** | Hard: **3**
 
 ## Topics
 
@@ -12,8 +12,8 @@ Easy: **30** | Medium: **31** | Hard: **2**
 |---|-------|--------|
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
-| 3 | [Strings](#3-strings) | 18 / 20 |
-| 4 | [Sliding Window](#4-sliding-window) | 0 / 11 |
+| 3 | [Strings](#3-strings) | 20 / 20 |
+| 4 | [Sliding Window](#4-sliding-window) | 1 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
@@ -88,7 +88,7 @@ Easy: **30** | Medium: **31** | Hard: **2**
 
 ## 3. Strings
 
-**18 / 20 solved**
+**20 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -110,12 +110,16 @@ Easy: **30** | Medium: **31** | Hard: **2**
 | 43 | [Multiply Strings](./03-Strings/0043-multiply-strings) | Medium | [Link](https://leetcode.com/problems/multiply-strings/) |
 | 6 | [Zigzag Conversion](./03-Strings/0006-zigzag-conversion) | Medium | [Link](https://leetcode.com/problems/zigzag-conversion/) |
 | 38 | [Count and Say](./03-Strings/0038-count-and-say) | Medium | [Link](https://leetcode.com/problems/count-and-say/) |
+| 165 | [Compare Version Numbers](./03-Strings/0165-compare-version-numbers) | Medium | [Link](https://leetcode.com/problems/compare-version-numbers/) |
+| 68 | [Text Justification](./03-Strings/0068-text-justification) | Hard | [Link](https://leetcode.com/problems/text-justification/) |
 
 ## 4. Sliding Window
 
-**0 / 11 solved**
+**1 / 11 solved**
 
-_Coming soon..._
+| # | Problem | Difficulty | LeetCode |
+|---|---------|------------|----------|
+| 643 | [Maximum Average Subarray I](./04-Sliding-Window/0643-maximum-average-subarray-i) | Easy | [Link](https://leetcode.com/problems/maximum-average-subarray-i/) |
 
 ## 5. Stack and Queue
 

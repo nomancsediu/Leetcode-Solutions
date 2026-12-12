@@ -565,5 +565,32 @@
     "topic": "Strings",
     "path": "03-Strings/0038-count-and-say",
     "status": "done"
+  },
+  {
+    "id": 165,
+    "title": "Compare Version Numbers",
+    "slug": "compare-version-numbers",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "path": "03-Strings/0165-compare-version-numbers",
+    "status": "done"
+  },
+  {
+    "id": 68,
+    "title": "Text Justification",
+    "slug": "text-justification",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "path": "03-Strings/0068-text-justification",
+    "status": "done"
+  },
+  {
+    "id": 643,
+    "title": "Maximum Average Subarray I",
+    "slug": "maximum-average-subarray-i",
+    "difficulty": "Easy",
+    "topic": "Sliding Window",
+    "path": "04-Sliding-Window/0643-maximum-average-subarray-i",
+    "status": "done"
   }
 ]
