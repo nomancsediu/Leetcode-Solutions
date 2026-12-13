@@ -592,5 +592,32 @@
     "topic": "Sliding Window",
     "path": "04-Sliding-Window/0643-maximum-average-subarray-i",
     "status": "done"
+  },
+  {
+    "id": 219,
+    "title": "Contains Duplicate II",
+    "slug": "contains-duplicate-ii",
+    "difficulty": "Easy",
+    "topic": "Sliding Window",
+    "path": "04-Sliding-Window/0219-contains-duplicate-ii",
+    "status": "done"
+  },
+  {
+    "id": 3,
+    "title": "Longest Substring Without Repeating Characters",
+    "slug": "longest-substring-without-repeating-characters",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "path": "04-Sliding-Window/0003-longest-substring-without-repeating-characters",
+    "status": "done"
+  },
+  {
+    "id": 424,
+    "title": "Longest Repeating Character Replacement",
+    "slug": "longest-repeating-character-replacement",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "path": "04-Sliding-Window/0424-longest-repeating-character-replacement",
+    "status": "done"
   }
 ]

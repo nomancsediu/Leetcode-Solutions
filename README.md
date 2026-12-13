@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[####----------------]` **66 / 300**
+**Progress:** `[####----------------]` **69 / 300**
 
-Easy: **31** | Medium: **32** | Hard: **3**
+Easy: **32** | Medium: **34** | Hard: **3**
 
 ## Topics
 
@@ -13,7 +13,7 @@ Easy: **31** | Medium: **32** | Hard: **3**
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
 | 3 | [Strings](#3-strings) | 20 / 20 |
-| 4 | [Sliding Window](#4-sliding-window) | 1 / 11 |
+| 4 | [Sliding Window](#4-sliding-window) | 4 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
@@ -115,11 +115,14 @@ Easy: **31** | Medium: **32** | Hard: **3**
 
 ## 4. Sliding Window
 
-**1 / 11 solved**
+**4 / 11 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
 | 643 | [Maximum Average Subarray I](./04-Sliding-Window/0643-maximum-average-subarray-i) | Easy | [Link](https://leetcode.com/problems/maximum-average-subarray-i/) |
+| 219 | [Contains Duplicate II](./04-Sliding-Window/0219-contains-duplicate-ii) | Easy | [Link](https://leetcode.com/problems/contains-duplicate-ii/) |
+| 3 | [Longest Substring Without Repeating Characters](./04-Sliding-Window/0003-longest-substring-without-repeating-characters) | Medium | [Link](https://leetcode.com/problems/longest-substring-without-repeating-characters/) |
+| 424 | [Longest Repeating Character Replacement](./04-Sliding-Window/0424-longest-repeating-character-replacement) | Medium | [Link](https://leetcode.com/problems/longest-repeating-character-replacement/) |
 
 ## 5. Stack and Queue
 
