@@ -619,5 +619,32 @@
     "topic": "Sliding Window",
     "path": "04-Sliding-Window/0424-longest-repeating-character-replacement",
     "status": "done"
+  },
+  {
+    "id": 567,
+    "title": "Permutation in String",
+    "slug": "permutation-in-string",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "path": "04-Sliding-Window/0567-permutation-in-string",
+    "status": "done"
+  },
+  {
+    "id": 438,
+    "title": "Find All Anagrams in a String",
+    "slug": "find-all-anagrams-in-a-string",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "path": "04-Sliding-Window/0438-find-all-anagrams-in-a-string",
+    "status": "done"
+  },
+  {
+    "id": 209,
+    "title": "Minimum Size Subarray Sum",
+    "slug": "minimum-size-subarray-sum",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "path": "04-Sliding-Window/0209-minimum-size-subarray-sum",
+    "status": "done"
   }
 ]
