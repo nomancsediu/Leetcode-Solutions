@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[####----------------]` **72 / 300**
+**Progress:** `[#####---------------]` **75 / 300**
 
-Easy: **32** | Medium: **37** | Hard: **3**
+Easy: **32** | Medium: **39** | Hard: **4**
 
 ## Topics
 
@@ -13,7 +13,7 @@ Easy: **32** | Medium: **37** | Hard: **3**
 | 1 | [Array and Hashing](#1-array-and-hashing) | 30 / 30 |
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
 | 3 | [Strings](#3-strings) | 20 / 20 |
-| 4 | [Sliding Window](#4-sliding-window) | 7 / 11 |
+| 4 | [Sliding Window](#4-sliding-window) | 10 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 0 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
@@ -115,7 +115,7 @@ Easy: **32** | Medium: **37** | Hard: **3**
 
 ## 4. Sliding Window
 
-**7 / 11 solved**
+**10 / 11 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -126,6 +126,9 @@ Easy: **32** | Medium: **37** | Hard: **3**
 | 567 | [Permutation in String](./04-Sliding-Window/0567-permutation-in-string) | Medium | [Link](https://leetcode.com/problems/permutation-in-string/) |
 | 438 | [Find All Anagrams in a String](./04-Sliding-Window/0438-find-all-anagrams-in-a-string) | Medium | [Link](https://leetcode.com/problems/find-all-anagrams-in-a-string/) |
 | 209 | [Minimum Size Subarray Sum](./04-Sliding-Window/0209-minimum-size-subarray-sum) | Medium | [Link](https://leetcode.com/problems/minimum-size-subarray-sum/) |
+| 904 | [Fruit Into Baskets](./04-Sliding-Window/0904-fruit-into-baskets) | Medium | [Link](https://leetcode.com/problems/fruit-into-baskets/) |
+| 1004 | [Max Consecutive Ones III](./04-Sliding-Window/1004-max-consecutive-ones-iii) | Medium | [Link](https://leetcode.com/problems/max-consecutive-ones-iii/) |
+| 76 | [Minimum Window Substring](./04-Sliding-Window/0076-minimum-window-substring) | Hard | [Link](https://leetcode.com/problems/minimum-window-substring/) |
 
 ## 5. Stack and Queue
 
