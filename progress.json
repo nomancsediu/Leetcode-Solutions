@@ -673,5 +673,32 @@
     "topic": "Sliding Window",
     "path": "04-Sliding-Window/0076-minimum-window-substring",
     "status": "done"
+  },
+  {
+    "id": 239,
+    "title": "Sliding Window Maximum",
+    "slug": "sliding-window-maximum",
+    "difficulty": "Hard",
+    "topic": "Sliding Window",
+    "path": "04-Sliding-Window/0239-sliding-window-maximum",
+    "status": "done"
+  },
+  {
+    "id": 20,
+    "title": "Valid Parentheses",
+    "slug": "valid-parentheses",
+    "difficulty": "Easy",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0020-valid-parentheses",
+    "status": "done"
+  },
+  {
+    "id": 155,
+    "title": "Min Stack",
+    "slug": "min-stack",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0155-min-stack",
+    "status": "done"
   }
 ]
