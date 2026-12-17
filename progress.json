@@ -700,5 +700,32 @@
     "topic": "Stack and Queue",
     "path": "05-Stack-and-Queue/0155-min-stack",
     "status": "done"
+  },
+  {
+    "id": 232,
+    "title": "Implement Queue using Stacks",
+    "slug": "implement-queue-using-stacks",
+    "difficulty": "Easy",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0232-implement-queue-using-stacks",
+    "status": "done"
+  },
+  {
+    "id": 225,
+    "title": "Implement Stack using Queues",
+    "slug": "implement-stack-using-queues",
+    "difficulty": "Easy",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0225-implement-stack-using-queues",
+    "status": "done"
+  },
+  {
+    "id": 496,
+    "title": "Next Greater Element I",
+    "slug": "next-greater-element-i",
+    "difficulty": "Easy",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0496-next-greater-element-i",
+    "status": "done"
   }
 ]
