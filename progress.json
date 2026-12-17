@@ -727,5 +727,32 @@
     "topic": "Stack and Queue",
     "path": "05-Stack-and-Queue/0496-next-greater-element-i",
     "status": "done"
+  },
+  {
+    "id": 150,
+    "title": "Evaluate Reverse Polish Notation",
+    "slug": "evaluate-reverse-polish-notation",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0150-evaluate-reverse-polish-notation",
+    "status": "done"
+  },
+  {
+    "id": 739,
+    "title": "Daily Temperatures",
+    "slug": "daily-temperatures",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0739-daily-temperatures",
+    "status": "done"
+  },
+  {
+    "id": 853,
+    "title": "Car Fleet",
+    "slug": "car-fleet",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0853-car-fleet",
+    "status": "done"
   }
 ]

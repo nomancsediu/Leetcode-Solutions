@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[#####---------------]` **81 / 300**
+**Progress:** `[#####---------------]` **84 / 300**
 
-Easy: **36** | Medium: **40** | Hard: **5**
+Easy: **36** | Medium: **43** | Hard: **5**
 
 ## Topics
 
@@ -14,7 +14,7 @@ Easy: **36** | Medium: **40** | Hard: **5**
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
 | 3 | [Strings](#3-strings) | 20 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
-| 5 | [Stack and Queue](#5-stack-and-queue) | 5 / 15 |
+| 5 | [Stack and Queue](#5-stack-and-queue) | 8 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
@@ -133,7 +133,7 @@ Easy: **36** | Medium: **40** | Hard: **5**
 
 ## 5. Stack and Queue
 
-**5 / 15 solved**
+**8 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -142,6 +142,9 @@ Easy: **36** | Medium: **40** | Hard: **5**
 | 232 | [Implement Queue using Stacks](./05-Stack-and-Queue/0232-implement-queue-using-stacks) | Easy | [Link](https://leetcode.com/problems/implement-queue-using-stacks/) |
 | 225 | [Implement Stack using Queues](./05-Stack-and-Queue/0225-implement-stack-using-queues) | Easy | [Link](https://leetcode.com/problems/implement-stack-using-queues/) |
 | 496 | [Next Greater Element I](./05-Stack-and-Queue/0496-next-greater-element-i) | Easy | [Link](https://leetcode.com/problems/next-greater-element-i/) |
+| 150 | [Evaluate Reverse Polish Notation](./05-Stack-and-Queue/0150-evaluate-reverse-polish-notation) | Medium | [Link](https://leetcode.com/problems/evaluate-reverse-polish-notation/) |
+| 739 | [Daily Temperatures](./05-Stack-and-Queue/0739-daily-temperatures) | Medium | [Link](https://leetcode.com/problems/daily-temperatures/) |
+| 853 | [Car Fleet](./05-Stack-and-Queue/0853-car-fleet) | Medium | [Link](https://leetcode.com/problems/car-fleet/) |
 
 ## 6. Binary Search
 
