@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[#####---------------]` **84 / 300**
+**Progress:** `[#####---------------]` **87 / 300**
 
-Easy: **36** | Medium: **43** | Hard: **5**
+Easy: **36** | Medium: **46** | Hard: **5**
 
 ## Topics
 
@@ -14,7 +14,7 @@ Easy: **36** | Medium: **43** | Hard: **5**
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
 | 3 | [Strings](#3-strings) | 20 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
-| 5 | [Stack and Queue](#5-stack-and-queue) | 8 / 15 |
+| 5 | [Stack and Queue](#5-stack-and-queue) | 11 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
@@ -133,7 +133,7 @@ Easy: **36** | Medium: **43** | Hard: **5**
 
 ## 5. Stack and Queue
 
-**8 / 15 solved**
+**11 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -145,6 +145,9 @@ Easy: **36** | Medium: **43** | Hard: **5**
 | 150 | [Evaluate Reverse Polish Notation](./05-Stack-and-Queue/0150-evaluate-reverse-polish-notation) | Medium | [Link](https://leetcode.com/problems/evaluate-reverse-polish-notation/) |
 | 739 | [Daily Temperatures](./05-Stack-and-Queue/0739-daily-temperatures) | Medium | [Link](https://leetcode.com/problems/daily-temperatures/) |
 | 853 | [Car Fleet](./05-Stack-and-Queue/0853-car-fleet) | Medium | [Link](https://leetcode.com/problems/car-fleet/) |
+| 503 | [Next Greater Element II](./05-Stack-and-Queue/0503-next-greater-element-ii) | Medium | [Link](https://leetcode.com/problems/next-greater-element-ii/) |
+| 394 | [Decode String](./05-Stack-and-Queue/0394-decode-string) | Medium | [Link](https://leetcode.com/problems/decode-string/) |
+| 71 | [Simplify Path](./05-Stack-and-Queue/0071-simplify-path) | Medium | [Link](https://leetcode.com/problems/simplify-path/) |
 
 ## 6. Binary Search
 

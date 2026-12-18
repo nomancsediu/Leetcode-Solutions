@@ -754,5 +754,32 @@
     "topic": "Stack and Queue",
     "path": "05-Stack-and-Queue/0853-car-fleet",
     "status": "done"
+  },
+  {
+    "id": 503,
+    "title": "Next Greater Element II",
+    "slug": "next-greater-element-ii",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0503-next-greater-element-ii",
+    "status": "done"
+  },
+  {
+    "id": 394,
+    "title": "Decode String",
+    "slug": "decode-string",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0394-decode-string",
+    "status": "done"
+  },
+  {
+    "id": 71,
+    "title": "Simplify Path",
+    "slug": "simplify-path",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0071-simplify-path",
+    "status": "done"
   }
 ]
