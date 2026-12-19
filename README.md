@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[#####---------------]` **87 / 300**
+**Progress:** `[######--------------]` **90 / 300**
 
-Easy: **36** | Medium: **46** | Hard: **5**
+Easy: **36** | Medium: **49** | Hard: **5**
 
 ## Topics
 
@@ -14,7 +14,7 @@ Easy: **36** | Medium: **46** | Hard: **5**
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
 | 3 | [Strings](#3-strings) | 20 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
-| 5 | [Stack and Queue](#5-stack-and-queue) | 11 / 15 |
+| 5 | [Stack and Queue](#5-stack-and-queue) | 14 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 0 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
@@ -133,7 +133,7 @@ Easy: **36** | Medium: **46** | Hard: **5**
 
 ## 5. Stack and Queue
 
-**11 / 15 solved**
+**14 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -148,6 +148,9 @@ Easy: **36** | Medium: **46** | Hard: **5**
 | 503 | [Next Greater Element II](./05-Stack-and-Queue/0503-next-greater-element-ii) | Medium | [Link](https://leetcode.com/problems/next-greater-element-ii/) |
 | 394 | [Decode String](./05-Stack-and-Queue/0394-decode-string) | Medium | [Link](https://leetcode.com/problems/decode-string/) |
 | 71 | [Simplify Path](./05-Stack-and-Queue/0071-simplify-path) | Medium | [Link](https://leetcode.com/problems/simplify-path/) |
+| 402 | [Remove K Digits](./05-Stack-and-Queue/0402-remove-k-digits) | Medium | [Link](https://leetcode.com/problems/remove-k-digits/) |
+| 735 | [Asteroid Collision](./05-Stack-and-Queue/0735-asteroid-collision) | Medium | [Link](https://leetcode.com/problems/asteroid-collision/) |
+| 227 | [Basic Calculator II](./05-Stack-and-Queue/0227-basic-calculator-ii) | Medium | [Link](https://leetcode.com/problems/basic-calculator-ii/) |
 
 ## 6. Binary Search
 

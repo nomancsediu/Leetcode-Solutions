@@ -781,5 +781,32 @@
     "topic": "Stack and Queue",
     "path": "05-Stack-and-Queue/0071-simplify-path",
     "status": "done"
+  },
+  {
+    "id": 402,
+    "title": "Remove K Digits",
+    "slug": "remove-k-digits",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0402-remove-k-digits",
+    "status": "done"
+  },
+  {
+    "id": 735,
+    "title": "Asteroid Collision",
+    "slug": "asteroid-collision",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0735-asteroid-collision",
+    "status": "done"
+  },
+  {
+    "id": 227,
+    "title": "Basic Calculator II",
+    "slug": "basic-calculator-ii",
+    "difficulty": "Medium",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0227-basic-calculator-ii",
+    "status": "done"
   }
 ]
