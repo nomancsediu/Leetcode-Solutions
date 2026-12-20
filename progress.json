@@ -808,5 +808,32 @@
     "topic": "Stack and Queue",
     "path": "05-Stack-and-Queue/0227-basic-calculator-ii",
     "status": "done"
+  },
+  {
+    "id": 84,
+    "title": "Largest Rectangle in Histogram",
+    "slug": "largest-rectangle-in-histogram",
+    "difficulty": "Hard",
+    "topic": "Stack and Queue",
+    "path": "05-Stack-and-Queue/0084-largest-rectangle-in-histogram",
+    "status": "done"
+  },
+  {
+    "id": 704,
+    "title": "Binary Search",
+    "slug": "binary-search",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0704-binary-search",
+    "status": "done"
+  },
+  {
+    "id": 35,
+    "title": "Search Insert Position",
+    "slug": "search-insert-position",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0035-search-insert-position",
+    "status": "done"
   }
 ]

@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[######--------------]` **90 / 300**
+**Progress:** `[######--------------]` **93 / 300**
 
-Easy: **36** | Medium: **49** | Hard: **5**
+Easy: **38** | Medium: **49** | Hard: **6**
 
 ## Topics
 
@@ -14,8 +14,8 @@ Easy: **36** | Medium: **49** | Hard: **5**
 | 2 | [Two Pointers](#2-two-pointers) | 15 / 15 |
 | 3 | [Strings](#3-strings) | 20 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
-| 5 | [Stack and Queue](#5-stack-and-queue) | 14 / 15 |
-| 6 | [Binary Search](#6-binary-search) | 0 / 15 |
+| 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
+| 6 | [Binary Search](#6-binary-search) | 2 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
@@ -133,7 +133,7 @@ Easy: **36** | Medium: **49** | Hard: **5**
 
 ## 5. Stack and Queue
 
-**14 / 15 solved**
+**15 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -151,12 +151,16 @@ Easy: **36** | Medium: **49** | Hard: **5**
 | 402 | [Remove K Digits](./05-Stack-and-Queue/0402-remove-k-digits) | Medium | [Link](https://leetcode.com/problems/remove-k-digits/) |
 | 735 | [Asteroid Collision](./05-Stack-and-Queue/0735-asteroid-collision) | Medium | [Link](https://leetcode.com/problems/asteroid-collision/) |
 | 227 | [Basic Calculator II](./05-Stack-and-Queue/0227-basic-calculator-ii) | Medium | [Link](https://leetcode.com/problems/basic-calculator-ii/) |
+| 84 | [Largest Rectangle in Histogram](./05-Stack-and-Queue/0084-largest-rectangle-in-histogram) | Hard | [Link](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
 
 ## 6. Binary Search
 
-**0 / 15 solved**
+**2 / 15 solved**
 
-_Coming soon..._
+| # | Problem | Difficulty | LeetCode |
+|---|---------|------------|----------|
+| 704 | [Binary Search](./06-Binary-Search/0704-binary-search) | Easy | [Link](https://leetcode.com/problems/binary-search/) |
+| 35 | [Search Insert Position](./06-Binary-Search/0035-search-insert-position) | Easy | [Link](https://leetcode.com/problems/search-insert-position/) |
 
 ## 7. Linked List
 
