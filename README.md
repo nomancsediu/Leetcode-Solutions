@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[######--------------]` **93 / 300**
+**Progress:** `[######--------------]` **96 / 300**
 
-Easy: **38** | Medium: **49** | Hard: **6**
+Easy: **41** | Medium: **49** | Hard: **6**
 
 ## Topics
 
@@ -15,7 +15,7 @@ Easy: **38** | Medium: **49** | Hard: **6**
 | 3 | [Strings](#3-strings) | 20 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
-| 6 | [Binary Search](#6-binary-search) | 2 / 15 |
+| 6 | [Binary Search](#6-binary-search) | 5 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
@@ -155,12 +155,15 @@ Easy: **38** | Medium: **49** | Hard: **6**
 
 ## 6. Binary Search
 
-**2 / 15 solved**
+**5 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
 | 704 | [Binary Search](./06-Binary-Search/0704-binary-search) | Easy | [Link](https://leetcode.com/problems/binary-search/) |
 | 35 | [Search Insert Position](./06-Binary-Search/0035-search-insert-position) | Easy | [Link](https://leetcode.com/problems/search-insert-position/) |
+| 69 | [Sqrt(x)](./06-Binary-Search/0069-sqrtx) | Easy | [Link](https://leetcode.com/problems/sqrtx/) |
+| 278 | [First Bad Version](./06-Binary-Search/0278-first-bad-version) | Easy | [Link](https://leetcode.com/problems/first-bad-version/) |
+| 367 | [Valid Perfect Square](./06-Binary-Search/0367-valid-perfect-square) | Easy | [Link](https://leetcode.com/problems/valid-perfect-square/) |
 
 ## 7. Linked List
 

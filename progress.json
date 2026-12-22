@@ -835,5 +835,32 @@
     "topic": "Binary Search",
     "path": "06-Binary-Search/0035-search-insert-position",
     "status": "done"
+  },
+  {
+    "id": 69,
+    "title": "Sqrt(x)",
+    "slug": "sqrtx",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0069-sqrtx",
+    "status": "done"
+  },
+  {
+    "id": 278,
+    "title": "First Bad Version",
+    "slug": "first-bad-version",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0278-first-bad-version",
+    "status": "done"
+  },
+  {
+    "id": 367,
+    "title": "Valid Perfect Square",
+    "slug": "valid-perfect-square",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0367-valid-perfect-square",
+    "status": "done"
   }
 ]
