@@ -862,5 +862,32 @@
     "topic": "Binary Search",
     "path": "06-Binary-Search/0367-valid-perfect-square",
     "status": "done"
+  },
+  {
+    "id": 74,
+    "title": "Search a 2D Matrix",
+    "slug": "search-a-2d-matrix",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0074-search-a-2d-matrix",
+    "status": "done"
+  },
+  {
+    "id": 875,
+    "title": "Koko Eating Bananas",
+    "slug": "koko-eating-bananas",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0875-koko-eating-bananas",
+    "status": "done"
+  },
+  {
+    "id": 153,
+    "title": "Find Minimum in Rotated Sorted Array",
+    "slug": "find-minimum-in-rotated-sorted-array",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0153-find-minimum-in-rotated-sorted-array",
+    "status": "done"
   }
 ]
