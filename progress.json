@@ -889,5 +889,32 @@
     "topic": "Binary Search",
     "path": "06-Binary-Search/0153-find-minimum-in-rotated-sorted-array",
     "status": "done"
+  },
+  {
+    "id": 33,
+    "title": "Search in Rotated Sorted Array",
+    "slug": "search-in-rotated-sorted-array",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0033-search-in-rotated-sorted-array",
+    "status": "done"
+  },
+  {
+    "id": 81,
+    "title": "Search in Rotated Sorted Array II",
+    "slug": "search-in-rotated-sorted-array-ii",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0081-search-in-rotated-sorted-array-ii",
+    "status": "done"
+  },
+  {
+    "id": 34,
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "slug": "find-first-and-last-position-of-element-in-sorted-array",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0034-find-first-and-last-position-of-element-in-sorted-array",
+    "status": "done"
   }
 ]

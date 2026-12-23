@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[######--------------]` **99 / 300**
+**Progress:** `[######--------------]` **102 / 300**
 
-Easy: **41** | Medium: **52** | Hard: **6**
+Easy: **41** | Medium: **55** | Hard: **6**
 
 ## Topics
 
@@ -15,7 +15,7 @@ Easy: **41** | Medium: **52** | Hard: **6**
 | 3 | [Strings](#3-strings) | 20 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
-| 6 | [Binary Search](#6-binary-search) | 8 / 15 |
+| 6 | [Binary Search](#6-binary-search) | 11 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
@@ -155,7 +155,7 @@ Easy: **41** | Medium: **52** | Hard: **6**
 
 ## 6. Binary Search
 
-**8 / 15 solved**
+**11 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -167,6 +167,9 @@ Easy: **41** | Medium: **52** | Hard: **6**
 | 74 | [Search a 2D Matrix](./06-Binary-Search/0074-search-a-2d-matrix) | Medium | [Link](https://leetcode.com/problems/search-a-2d-matrix/) |
 | 875 | [Koko Eating Bananas](./06-Binary-Search/0875-koko-eating-bananas) | Medium | [Link](https://leetcode.com/problems/koko-eating-bananas/) |
 | 153 | [Find Minimum in Rotated Sorted Array](./06-Binary-Search/0153-find-minimum-in-rotated-sorted-array) | Medium | [Link](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) |
+| 33 | [Search in Rotated Sorted Array](./06-Binary-Search/0033-search-in-rotated-sorted-array) | Medium | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array/) |
+| 81 | [Search in Rotated Sorted Array II](./06-Binary-Search/0081-search-in-rotated-sorted-array-ii) | Medium | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) |
+| 34 | [Find First and Last Position of Element in Sorted Array](./06-Binary-Search/0034-find-first-and-last-position-of-element-in-sorted-array) | Medium | [Link](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) |
 
 ## 7. Linked List
 
