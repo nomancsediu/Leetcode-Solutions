@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[######--------------]` **102 / 300**
+**Progress:** `[#######-------------]` **105 / 300**
 
-Easy: **41** | Medium: **55** | Hard: **6**
+Easy: **41** | Medium: **58** | Hard: **6**
 
 ## Topics
 
@@ -15,7 +15,7 @@ Easy: **41** | Medium: **55** | Hard: **6**
 | 3 | [Strings](#3-strings) | 20 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
-| 6 | [Binary Search](#6-binary-search) | 11 / 15 |
+| 6 | [Binary Search](#6-binary-search) | 14 / 15 |
 | 7 | [Linked List](#7-linked-list) | 0 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
@@ -155,7 +155,7 @@ Easy: **41** | Medium: **55** | Hard: **6**
 
 ## 6. Binary Search
 
-**11 / 15 solved**
+**14 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -170,6 +170,9 @@ Easy: **41** | Medium: **55** | Hard: **6**
 | 33 | [Search in Rotated Sorted Array](./06-Binary-Search/0033-search-in-rotated-sorted-array) | Medium | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array/) |
 | 81 | [Search in Rotated Sorted Array II](./06-Binary-Search/0081-search-in-rotated-sorted-array-ii) | Medium | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) |
 | 34 | [Find First and Last Position of Element in Sorted Array](./06-Binary-Search/0034-find-first-and-last-position-of-element-in-sorted-array) | Medium | [Link](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) |
+| 162 | [Find Peak Element](./06-Binary-Search/0162-find-peak-element) | Medium | [Link](https://leetcode.com/problems/find-peak-element/) |
+| 1011 | [Capacity To Ship Packages Within D Days](./06-Binary-Search/1011-capacity-to-ship-packages-within-d-days) | Medium | [Link](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) |
+| 981 | [Time Based Key-Value Store](./06-Binary-Search/0981-time-based-key-value-store) | Medium | [Link](https://leetcode.com/problems/time-based-key-value-store/) |
 
 ## 7. Linked List
 
