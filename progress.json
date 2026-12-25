@@ -943,5 +943,32 @@
     "topic": "Binary Search",
     "path": "06-Binary-Search/0981-time-based-key-value-store",
     "status": "done"
+  },
+  {
+    "id": 4,
+    "title": "Median of Two Sorted Arrays",
+    "slug": "median-of-two-sorted-arrays",
+    "difficulty": "Hard",
+    "topic": "Binary Search",
+    "path": "06-Binary-Search/0004-median-of-two-sorted-arrays",
+    "status": "done"
+  },
+  {
+    "id": 206,
+    "title": "Reverse Linked List",
+    "slug": "reverse-linked-list",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0206-reverse-linked-list",
+    "status": "done"
+  },
+  {
+    "id": 21,
+    "title": "Merge Two Sorted Lists",
+    "slug": "merge-two-sorted-lists",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0021-merge-two-sorted-lists",
+    "status": "done"
   }
 ]

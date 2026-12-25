@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[#######-------------]` **105 / 300**
+**Progress:** `[#######-------------]` **108 / 300**
 
-Easy: **41** | Medium: **58** | Hard: **6**
+Easy: **43** | Medium: **58** | Hard: **7**
 
 ## Topics
 
@@ -15,8 +15,8 @@ Easy: **41** | Medium: **58** | Hard: **6**
 | 3 | [Strings](#3-strings) | 20 / 20 |
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
-| 6 | [Binary Search](#6-binary-search) | 14 / 15 |
-| 7 | [Linked List](#7-linked-list) | 0 / 20 |
+| 6 | [Binary Search](#6-binary-search) | 15 / 15 |
+| 7 | [Linked List](#7-linked-list) | 2 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
 | 10 | [Heap and Priority Queue](#10-heap-and-priority-queue) | 0 / 11 |
@@ -155,7 +155,7 @@ Easy: **41** | Medium: **58** | Hard: **6**
 
 ## 6. Binary Search
 
-**14 / 15 solved**
+**15 / 15 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -173,12 +173,16 @@ Easy: **41** | Medium: **58** | Hard: **6**
 | 162 | [Find Peak Element](./06-Binary-Search/0162-find-peak-element) | Medium | [Link](https://leetcode.com/problems/find-peak-element/) |
 | 1011 | [Capacity To Ship Packages Within D Days](./06-Binary-Search/1011-capacity-to-ship-packages-within-d-days) | Medium | [Link](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) |
 | 981 | [Time Based Key-Value Store](./06-Binary-Search/0981-time-based-key-value-store) | Medium | [Link](https://leetcode.com/problems/time-based-key-value-store/) |
+| 4 | [Median of Two Sorted Arrays](./06-Binary-Search/0004-median-of-two-sorted-arrays) | Hard | [Link](https://leetcode.com/problems/median-of-two-sorted-arrays/) |
 
 ## 7. Linked List
 
-**0 / 20 solved**
+**2 / 20 solved**
 
-_Coming soon..._
+| # | Problem | Difficulty | LeetCode |
+|---|---------|------------|----------|
+| 206 | [Reverse Linked List](./07-Linked-List/0206-reverse-linked-list) | Easy | [Link](https://leetcode.com/problems/reverse-linked-list/) |
+| 21 | [Merge Two Sorted Lists](./07-Linked-List/0021-merge-two-sorted-lists) | Easy | [Link](https://leetcode.com/problems/merge-two-sorted-lists/) |
 
 ## 8. Trees
 
