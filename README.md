@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[#######-------------]` **108 / 300**
+**Progress:** `[#######-------------]` **111 / 300**
 
-Easy: **43** | Medium: **58** | Hard: **7**
+Easy: **46** | Medium: **58** | Hard: **7**
 
 ## Topics
 
@@ -16,7 +16,7 @@ Easy: **43** | Medium: **58** | Hard: **7**
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 15 / 15 |
-| 7 | [Linked List](#7-linked-list) | 2 / 20 |
+| 7 | [Linked List](#7-linked-list) | 5 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
 | 10 | [Heap and Priority Queue](#10-heap-and-priority-queue) | 0 / 11 |
@@ -177,12 +177,15 @@ Easy: **43** | Medium: **58** | Hard: **7**
 
 ## 7. Linked List
 
-**2 / 20 solved**
+**5 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
 | 206 | [Reverse Linked List](./07-Linked-List/0206-reverse-linked-list) | Easy | [Link](https://leetcode.com/problems/reverse-linked-list/) |
 | 21 | [Merge Two Sorted Lists](./07-Linked-List/0021-merge-two-sorted-lists) | Easy | [Link](https://leetcode.com/problems/merge-two-sorted-lists/) |
+| 141 | [Linked List Cycle](./07-Linked-List/0141-linked-list-cycle) | Easy | [Link](https://leetcode.com/problems/linked-list-cycle/) |
+| 876 | [Middle of the Linked List](./07-Linked-List/0876-middle-of-the-linked-list) | Easy | [Link](https://leetcode.com/problems/middle-of-the-linked-list/) |
+| 83 | [Remove Duplicates from Sorted List](./07-Linked-List/0083-remove-duplicates-from-sorted-list) | Easy | [Link](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) |
 
 ## 8. Trees
 

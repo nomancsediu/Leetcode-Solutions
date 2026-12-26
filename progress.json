@@ -970,5 +970,32 @@
     "topic": "Linked List",
     "path": "07-Linked-List/0021-merge-two-sorted-lists",
     "status": "done"
+  },
+  {
+    "id": 141,
+    "title": "Linked List Cycle",
+    "slug": "linked-list-cycle",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0141-linked-list-cycle",
+    "status": "done"
+  },
+  {
+    "id": 876,
+    "title": "Middle of the Linked List",
+    "slug": "middle-of-the-linked-list",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0876-middle-of-the-linked-list",
+    "status": "done"
+  },
+  {
+    "id": 83,
+    "title": "Remove Duplicates from Sorted List",
+    "slug": "remove-duplicates-from-sorted-list",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0083-remove-duplicates-from-sorted-list",
+    "status": "done"
   }
 ]
