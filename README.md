@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[#######-------------]` **111 / 300**
+**Progress:** `[#######-------------]` **114 / 300**
 
-Easy: **46** | Medium: **58** | Hard: **7**
+Easy: **49** | Medium: **58** | Hard: **7**
 
 ## Topics
 
@@ -16,7 +16,7 @@ Easy: **46** | Medium: **58** | Hard: **7**
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 15 / 15 |
-| 7 | [Linked List](#7-linked-list) | 5 / 20 |
+| 7 | [Linked List](#7-linked-list) | 8 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
 | 10 | [Heap and Priority Queue](#10-heap-and-priority-queue) | 0 / 11 |
@@ -177,7 +177,7 @@ Easy: **46** | Medium: **58** | Hard: **7**
 
 ## 7. Linked List
 
-**5 / 20 solved**
+**8 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -186,6 +186,9 @@ Easy: **46** | Medium: **58** | Hard: **7**
 | 141 | [Linked List Cycle](./07-Linked-List/0141-linked-list-cycle) | Easy | [Link](https://leetcode.com/problems/linked-list-cycle/) |
 | 876 | [Middle of the Linked List](./07-Linked-List/0876-middle-of-the-linked-list) | Easy | [Link](https://leetcode.com/problems/middle-of-the-linked-list/) |
 | 83 | [Remove Duplicates from Sorted List](./07-Linked-List/0083-remove-duplicates-from-sorted-list) | Easy | [Link](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) |
+| 234 | [Palindrome Linked List](./07-Linked-List/0234-palindrome-linked-list) | Easy | [Link](https://leetcode.com/problems/palindrome-linked-list/) |
+| 160 | [Intersection of Two Linked Lists](./07-Linked-List/0160-intersection-of-two-linked-lists) | Easy | [Link](https://leetcode.com/problems/intersection-of-two-linked-lists/) |
+| 203 | [Remove Linked List Elements](./07-Linked-List/0203-remove-linked-list-elements) | Easy | [Link](https://leetcode.com/problems/remove-linked-list-elements/) |
 
 ## 8. Trees
 

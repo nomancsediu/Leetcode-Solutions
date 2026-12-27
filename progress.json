@@ -997,5 +997,32 @@
     "topic": "Linked List",
     "path": "07-Linked-List/0083-remove-duplicates-from-sorted-list",
     "status": "done"
+  },
+  {
+    "id": 234,
+    "title": "Palindrome Linked List",
+    "slug": "palindrome-linked-list",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0234-palindrome-linked-list",
+    "status": "done"
+  },
+  {
+    "id": 160,
+    "title": "Intersection of Two Linked Lists",
+    "slug": "intersection-of-two-linked-lists",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0160-intersection-of-two-linked-lists",
+    "status": "done"
+  },
+  {
+    "id": 203,
+    "title": "Remove Linked List Elements",
+    "slug": "remove-linked-list-elements",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0203-remove-linked-list-elements",
+    "status": "done"
   }
 ]
