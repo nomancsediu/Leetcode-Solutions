@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[#######-------------]` **114 / 300**
+**Progress:** `[#######-------------]` **117 / 300**
 
-Easy: **49** | Medium: **58** | Hard: **7**
+Easy: **49** | Medium: **61** | Hard: **7**
 
 ## Topics
 
@@ -16,7 +16,7 @@ Easy: **49** | Medium: **58** | Hard: **7**
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 15 / 15 |
-| 7 | [Linked List](#7-linked-list) | 8 / 20 |
+| 7 | [Linked List](#7-linked-list) | 11 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
 | 10 | [Heap and Priority Queue](#10-heap-and-priority-queue) | 0 / 11 |
@@ -177,7 +177,7 @@ Easy: **49** | Medium: **58** | Hard: **7**
 
 ## 7. Linked List
 
-**8 / 20 solved**
+**11 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -189,6 +189,9 @@ Easy: **49** | Medium: **58** | Hard: **7**
 | 234 | [Palindrome Linked List](./07-Linked-List/0234-palindrome-linked-list) | Easy | [Link](https://leetcode.com/problems/palindrome-linked-list/) |
 | 160 | [Intersection of Two Linked Lists](./07-Linked-List/0160-intersection-of-two-linked-lists) | Easy | [Link](https://leetcode.com/problems/intersection-of-two-linked-lists/) |
 | 203 | [Remove Linked List Elements](./07-Linked-List/0203-remove-linked-list-elements) | Easy | [Link](https://leetcode.com/problems/remove-linked-list-elements/) |
+| 143 | [Reorder List](./07-Linked-List/0143-reorder-list) | Medium | [Link](https://leetcode.com/problems/reorder-list/) |
+| 19 | [Remove Nth Node From End of List](./07-Linked-List/0019-remove-nth-node-from-end-of-list) | Medium | [Link](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) |
+| 2 | [Add Two Numbers](./07-Linked-List/0002-add-two-numbers) | Medium | [Link](https://leetcode.com/problems/add-two-numbers/) |
 
 ## 8. Trees
 

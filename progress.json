@@ -1024,5 +1024,32 @@
     "topic": "Linked List",
     "path": "07-Linked-List/0203-remove-linked-list-elements",
     "status": "done"
+  },
+  {
+    "id": 143,
+    "title": "Reorder List",
+    "slug": "reorder-list",
+    "difficulty": "Medium",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0143-reorder-list",
+    "status": "done"
+  },
+  {
+    "id": 19,
+    "title": "Remove Nth Node From End of List",
+    "slug": "remove-nth-node-from-end-of-list",
+    "difficulty": "Medium",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0019-remove-nth-node-from-end-of-list",
+    "status": "done"
+  },
+  {
+    "id": 2,
+    "title": "Add Two Numbers",
+    "slug": "add-two-numbers",
+    "difficulty": "Medium",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0002-add-two-numbers",
+    "status": "done"
   }
 ]
