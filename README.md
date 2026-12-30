@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[########------------]` **120 / 300**
+**Progress:** `[########------------]` **121 / 300**
 
-Easy: **49** | Medium: **64** | Hard: **7**
+Easy: **49** | Medium: **65** | Hard: **7**
 
 ## Topics
 
@@ -16,7 +16,7 @@ Easy: **49** | Medium: **64** | Hard: **7**
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 15 / 15 |
-| 7 | [Linked List](#7-linked-list) | 14 / 20 |
+| 7 | [Linked List](#7-linked-list) | 15 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
 | 10 | [Heap and Priority Queue](#10-heap-and-priority-queue) | 0 / 11 |
@@ -177,7 +177,7 @@ Easy: **49** | Medium: **64** | Hard: **7**
 
 ## 7. Linked List
 
-**14 / 20 solved**
+**15 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -195,6 +195,7 @@ Easy: **49** | Medium: **64** | Hard: **7**
 | 142 | [Linked List Cycle II](./07-Linked-List/0142-linked-list-cycle-ii) | Medium | [Link](https://leetcode.com/problems/linked-list-cycle-ii/) |
 | 24 | [Swap Nodes in Pairs](./07-Linked-List/0024-swap-nodes-in-pairs) | Medium | [Link](https://leetcode.com/problems/swap-nodes-in-pairs/) |
 | 328 | [Odd Even Linked List](./07-Linked-List/0328-odd-even-linked-list) | Medium | [Link](https://leetcode.com/problems/odd-even-linked-list/) |
+| 61 | [Rotate List](./07-Linked-List/0061-rotate-list) | Medium | [Link](https://leetcode.com/problems/rotate-list/) |
 
 ## 8. Trees
 
