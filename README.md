@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[########------------]` **121 / 300**
+**Progress:** `[########------------]` **124 / 300**
 
-Easy: **49** | Medium: **65** | Hard: **7**
+Easy: **49** | Medium: **68** | Hard: **7**
 
 ## Topics
 
@@ -16,7 +16,7 @@ Easy: **49** | Medium: **65** | Hard: **7**
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 15 / 15 |
-| 7 | [Linked List](#7-linked-list) | 15 / 20 |
+| 7 | [Linked List](#7-linked-list) | 18 / 20 |
 | 8 | [Trees](#8-trees) | 0 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
 | 10 | [Heap and Priority Queue](#10-heap-and-priority-queue) | 0 / 11 |
@@ -177,7 +177,7 @@ Easy: **49** | Medium: **65** | Hard: **7**
 
 ## 7. Linked List
 
-**15 / 20 solved**
+**18 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -196,6 +196,9 @@ Easy: **49** | Medium: **65** | Hard: **7**
 | 24 | [Swap Nodes in Pairs](./07-Linked-List/0024-swap-nodes-in-pairs) | Medium | [Link](https://leetcode.com/problems/swap-nodes-in-pairs/) |
 | 328 | [Odd Even Linked List](./07-Linked-List/0328-odd-even-linked-list) | Medium | [Link](https://leetcode.com/problems/odd-even-linked-list/) |
 | 61 | [Rotate List](./07-Linked-List/0061-rotate-list) | Medium | [Link](https://leetcode.com/problems/rotate-list/) |
+| 148 | [Sort List](./07-Linked-List/0148-sort-list) | Medium | [Link](https://leetcode.com/problems/sort-list/) |
+| 138 | [Copy List with Random Pointer](./07-Linked-List/0138-copy-list-with-random-pointer) | Medium | [Link](https://leetcode.com/problems/copy-list-with-random-pointer/) |
+| 146 | [LRU Cache](./07-Linked-List/0146-lru-cache) | Medium | [Link](https://leetcode.com/problems/lru-cache/) |
 
 ## 8. Trees
 
