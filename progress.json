@@ -1114,5 +1114,32 @@
     "topic": "Linked List",
     "path": "07-Linked-List/0146-lru-cache",
     "status": "done"
+  },
+  {
+    "id": 23,
+    "title": "Merge k Sorted Lists",
+    "slug": "merge-k-sorted-lists",
+    "difficulty": "Hard",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0023-merge-k-sorted-lists",
+    "status": "done"
+  },
+  {
+    "id": 25,
+    "title": "Reverse Nodes in k-Group",
+    "slug": "reverse-nodes-in-k-group",
+    "difficulty": "Hard",
+    "topic": "Linked List",
+    "path": "07-Linked-List/0025-reverse-nodes-in-k-group",
+    "status": "done"
+  },
+  {
+    "id": 104,
+    "title": "Maximum Depth of Binary Tree",
+    "slug": "maximum-depth-of-binary-tree",
+    "difficulty": "Easy",
+    "topic": "Trees",
+    "path": "08-Trees/0104-maximum-depth-of-binary-tree",
+    "status": "done"
   }
 ]

@@ -2,9 +2,9 @@
 
 Most popular **interview problems**, **topic wise** and ordered **Easy to Hard**. **3 problems/day**, auto-updated with GitHub Actions.
 
-**Progress:** `[########------------]` **124 / 300**
+**Progress:** `[########------------]` **127 / 300**
 
-Easy: **49** | Medium: **68** | Hard: **7**
+Easy: **50** | Medium: **68** | Hard: **9**
 
 ## Topics
 
@@ -16,8 +16,8 @@ Easy: **49** | Medium: **68** | Hard: **7**
 | 4 | [Sliding Window](#4-sliding-window) | 11 / 11 |
 | 5 | [Stack and Queue](#5-stack-and-queue) | 15 / 15 |
 | 6 | [Binary Search](#6-binary-search) | 15 / 15 |
-| 7 | [Linked List](#7-linked-list) | 18 / 20 |
-| 8 | [Trees](#8-trees) | 0 / 30 |
+| 7 | [Linked List](#7-linked-list) | 20 / 20 |
+| 8 | [Trees](#8-trees) | 1 / 30 |
 | 9 | [Backtracking](#9-backtracking) | 0 / 15 |
 | 10 | [Heap and Priority Queue](#10-heap-and-priority-queue) | 0 / 11 |
 | 11 | [Graphs](#11-graphs) | 0 / 25 |
@@ -177,7 +177,7 @@ Easy: **49** | Medium: **68** | Hard: **7**
 
 ## 7. Linked List
 
-**18 / 20 solved**
+**20 / 20 solved**
 
 | # | Problem | Difficulty | LeetCode |
 |---|---------|------------|----------|
@@ -199,12 +199,16 @@ Easy: **49** | Medium: **68** | Hard: **7**
 | 148 | [Sort List](./07-Linked-List/0148-sort-list) | Medium | [Link](https://leetcode.com/problems/sort-list/) |
 | 138 | [Copy List with Random Pointer](./07-Linked-List/0138-copy-list-with-random-pointer) | Medium | [Link](https://leetcode.com/problems/copy-list-with-random-pointer/) |
 | 146 | [LRU Cache](./07-Linked-List/0146-lru-cache) | Medium | [Link](https://leetcode.com/problems/lru-cache/) |
+| 23 | [Merge k Sorted Lists](./07-Linked-List/0023-merge-k-sorted-lists) | Hard | [Link](https://leetcode.com/problems/merge-k-sorted-lists/) |
+| 25 | [Reverse Nodes in k-Group](./07-Linked-List/0025-reverse-nodes-in-k-group) | Hard | [Link](https://leetcode.com/problems/reverse-nodes-in-k-group/) |
 
 ## 8. Trees
 
-**0 / 30 solved**
+**1 / 30 solved**
 
-_Coming soon..._
+| # | Problem | Difficulty | LeetCode |
+|---|---------|------------|----------|
+| 104 | [Maximum Depth of Binary Tree](./08-Trees/0104-maximum-depth-of-binary-tree) | Easy | [Link](https://leetcode.com/problems/maximum-depth-of-binary-tree/) |
 
 ## 9. Backtracking
 
